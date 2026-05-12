@@ -1,0 +1,14 @@
+# Runtime dependencies
+fastapi
+uvicorn[standard]
+streamlit
+langchain
+langgraph
+langchain-groq
+groq
+pydantic
+python-dotenv
+python-multipart
+openai-whisper
+mem0ai
+httpx

@@ -1,0 +1,276 @@
+{
+  "chats": [
+    {
+      "session_id": "session-1775927791",
+      "user_input": "create a file containing 5 lines poem on cricket",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\ud83d\udcc1 **create** `cricket_poem.txt`\n\nReply **yes** to confirm or **no** to cancel.",
+      "timestamp": "2026-04-11T22:47:49.066091"
+    },
+    {
+      "session_id": "session-1775927791",
+      "user_input": "create a file containing 5 lines poem on cricket",
+      "summary": "\u2705 File created: cricket_poem.txt (163 chars written)",
+      "timestamp": "2026-04-11T22:48:03.898256"
+    },
+    {
+      "session_id": "session-1775928236",
+      "user_input": "create a json file containing data of indian cricket team and age of the year 2011",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **json** code for: _create a json file containing data of indian cricket team and age of t",
+      "timestamp": "2026-04-11T22:55:47.285042"
+    },
+    {
+      "session_id": "session-1775928236",
+      "user_input": "create a .py file storing a code to check for palindromes",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **python** code for: _code to check for palindromes_ \u2192 save as `palindrome.py`\n\nReply **ye",
+      "timestamp": "2026-04-11T22:58:28.010674"
+    },
+    {
+      "session_id": "session-1775928236",
+      "user_input": "create a .py file storing a code to check for palindromes",
+      "summary": "\u2705 Generated `python` code and saved to `palindrome.py`.\n\n```python\nimport re\nfrom typing import List, Tuple\n\ndef is_palindrome(text: str, *, case_inse",
+      "timestamp": "2026-04-11T22:59:08.074719"
+    },
+    {
+      "session_id": "session-1775928236",
+      "user_input": "create a .json file containing data of 2011 indian cricket team cricket players as key and their age",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\ud83d\udcc1 **create** `2011_indian_cricket_team.json`\n\nReply **yes** to confirm or **no** to cancel.",
+      "timestamp": "2026-04-11T23:02:03.069519"
+    },
+    {
+      "session_id": "session-1775928236",
+      "user_input": "create a .json file containing data of 2011 indian cricket team cricket players as key and their age",
+      "summary": "```json\n{\n  \"MS Dhoni\": 30,\n  \"Sachin Tendulkar\": 38,\n  \"Virender Sehwag\": 33,\n  \"Gautam Gambhir\": 30,\n  \"Virat Kohli\": 23,\n  \"Yuvraj Singh\": 30,\n  \"S",
+      "timestamp": "2026-04-11T23:02:32.242721"
+    },
+    {
+      "session_id": "session-1775929027",
+      "user_input": "create a .cpp file and save code how to check if a given element is present in array in it",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **cpp** code for: _how to check if a given element is present in array_ \u2192 save as `check_e",
+      "timestamp": "2026-04-11T23:10:41.688223"
+    },
+    {
+      "session_id": "session-1775929027",
+      "user_input": "create a .cpp file and save code how to check if a given element is present in array in it",
+      "summary": "\u274c Code generated but could not save `check_element.cpp`: 'StructuredTool' object is not callable",
+      "timestamp": "2026-04-11T23:11:09.074887"
+    },
+    {
+      "session_id": "session-1775929473",
+      "user_input": "create a .cpp file and save code how to check if a given element is present in array in it",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **cpp** code for: _how to check if a given element is present in array_ \u2192 save as `check_e",
+      "timestamp": "2026-04-11T23:15:09.525436"
+    },
+    {
+      "session_id": "session-1775929473",
+      "user_input": "create a .cpp file and save code how to check if a given element is present in array in it",
+      "summary": "\u2705 Generated `cpp` code and saved to `check_element.cpp`.\n\n```cpp\n#include <iostream>\n\nbool contains(const int* arr, std::size_t size, int value)\n{\n   ",
+      "timestamp": "2026-04-11T23:15:39.565424"
+    },
+    {
+      "session_id": "session-1775929819",
+      "user_input": "create a .py file and store code to check whether a number is prime or not",
+      "summary": "Here\u2019s a minimal file named `prime_check.py` that defines a function `is_prime(n)` and includes a small CLI so it can be run directly.\n\n```python\n#!/u",
+      "timestamp": "2026-04-11T23:21:38.251410"
+    },
+    {
+      "session_id": "session-1775930286",
+      "user_input": "create a .py file containing code of printing hello world ",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **python** code for: _printing hello world_ \u2192 save as `hello_world.py`\n\nReply **yes** to c",
+      "timestamp": "2026-04-11T23:29:09.211784"
+    },
+    {
+      "session_id": "session-1775930286",
+      "user_input": "create a .py file containing code of printing hello world ",
+      "summary": "\u2705 Generated `python` code and saved to `hello_world.py`.\n\n```python\n#!/usr/bin/env python3\n\"\"\"\nhello_world.py\n\nA simple script that prints \"Hello, Wor",
+      "timestamp": "2026-04-11T23:29:38.349533"
+    },
+    {
+      "session_id": "session-1775930430",
+      "user_input": "create a cpp file that prints hello world",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **cpp** code for: _prints hello world_ \u2192 save as `hello.cpp`\n\nReply **yes** to confirm or ",
+      "timestamp": "2026-04-11T23:31:15.145022"
+    },
+    {
+      "session_id": "session-1775930430",
+      "user_input": "create a cpp file that prints hello world",
+      "summary": "\u2705 Generated `cpp` code and saved to `hello.cpp`.\n\n```cpp\n#include <iostream>\n\nint main() {\n    std::cout << \"hello world\" << std::endl;\n    return 0;\n",
+      "timestamp": "2026-04-11T23:31:44.106873"
+    },
+    {
+      "session_id": "session-1775930672",
+      "user_input": "create a cpp file that prints hello everyone ",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **cpp** code for: _create a cpp file that prints hello everyone_ \u2192 save as `hello.cpp`\n\nRe",
+      "timestamp": "2026-04-11T23:35:49.428812"
+    },
+    {
+      "session_id": "session-1775930672",
+      "user_input": "create a cpp file that prints hello everyone ",
+      "summary": "\u2705 Generated `cpp` code and saved to `hello.cpp`.\n\n```cpp\n#include <iostream>\n\nint main() {\n    std::cout << \"hello everyone\" << std::endl;\n    return ",
+      "timestamp": "2026-04-11T23:36:21.055311"
+    },
+    {
+      "session_id": "session-1775936331",
+      "user_input": "create a .cpp file for printing the string \"My name is Aaditya\"",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **cpp** code for: _printing the string \"My name is Aaditya\"_ \u2192 save as `main.cpp`\n\nReply *",
+      "timestamp": "2026-04-12T01:10:56.023471"
+    },
+    {
+      "session_id": "session-1775936331",
+      "user_input": "create a .cpp file for printing the string \"My name is Aaditya\"",
+      "summary": "\u2705 Generated `cpp` code and saved to `main.cpp`.\n\n```cpp\n#include <iostream>\n\nint main() {\n    std::cout << \"My name is Aaditya\" << std::endl;\n    retu",
+      "timestamp": "2026-04-12T01:11:19.370825"
+    },
+    {
+      "session_id": "session-1775936825",
+      "user_input": "create a .py file to calculate square of a given number",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **python** code for: _calculate square of a given number_ \u2192 save as `square.py`\n\nReply **y",
+      "timestamp": "2026-04-12T01:17:59.040841"
+    },
+    {
+      "session_id": "session-1775936825",
+      "user_input": "create a .py file to calculate square of a given number",
+      "summary": "\u2705 Generated `python` code and saved to `square.py`.\n\n```python\nimport math\n\n\ndef square(number: float) -> float:\n    \"\"\"\n    Return the square of a gi",
+      "timestamp": "2026-04-12T01:18:35.223561"
+    },
+    {
+      "session_id": "session-1775937715",
+      "user_input": "create a .py file that calculates cube of a given number",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **python** code for: _calculates cube of a given number_ \u2192 save as `cube.py`\n\nReply **yes*",
+      "timestamp": "2026-04-12T01:32:24.689866"
+    },
+    {
+      "session_id": "session-1775937715",
+      "user_input": "create a .py file that calculates cube of a given number",
+      "summary": "\u2705 Generated `python` code and saved to `cube.py`.\n\n```python\ndef cube(number):\n    \"\"\"\n    Return the cube of a given number.\n\n    Parameters\n    ----",
+      "timestamp": "2026-04-12T01:32:47.288398"
+    },
+    {
+      "session_id": "session-1775937832",
+      "user_input": "create a .py file that calculates root of a given number",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **python** code for: _calculates root of a given number_ \u2192 save as `root.py`\n\nReply **yes*",
+      "timestamp": "2026-04-12T01:34:43.078463"
+    },
+    {
+      "session_id": "session-1775937832",
+      "user_input": "create a .py file that calculates root of a given number",
+      "summary": "\u2705 Generated `python` code and saved to `root.py`.\n\n```python\nimport math\n\n\ndef root(value, degree=2):\n    \"\"\"\n    Compute the n-th root of a given num",
+      "timestamp": "2026-04-12T01:35:06.244344"
+    },
+    {
+      "session_id": "session-1775938024",
+      "user_input": "create a .py file to check if a number is greater than or smaller than 0",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **python** code for: _check if a number is greater than or smaller than 0_ \u2192 save as `chec",
+      "timestamp": "2026-04-12T01:37:57.392036"
+    },
+    {
+      "session_id": "session-1775938024",
+      "user_input": "create a .py file to check if a number is greater than or smaller than 0",
+      "summary": "\u2705 Generated `python` code and saved to `check_number.py`.\n\n```python\ndef check_number(n: float) -> str:\n    \"\"\"\n    Return 'positive' if n > 0, 'negat",
+      "timestamp": "2026-04-12T01:38:20.993548"
+    },
+    {
+      "session_id": "session-1775938024",
+      "user_input": "Create a .txt file to store information about machine learning.",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\ud83d\udcc1 **create** `machine_learning.txt`\n\nReply **yes** to confirm or **no** to cancel.",
+      "timestamp": "2026-04-12T01:40:16.458487"
+    },
+    {
+      "session_id": "session-1775938024",
+      "user_input": "Create a .txt file to store information about machine learning.",
+      "summary": "\u2705 File created: machine_learning.txt (0 chars written)",
+      "timestamp": "2026-04-12T01:40:45.661177"
+    },
+    {
+      "session_id": "session-1775938024",
+      "user_input": "Python file with a code of generating all the sum and printing it of an array.",
+      "summary": "\u26a0\ufe0f **Confirmation required** before I proceed:\n\n\u270f\ufe0f Generate **python** code for: _generating all the sum and printing it of an array_ \u2192 save as `sum_a",
+      "timestamp": "2026-04-12T01:41:32.712723"
+    },
+    {
+      "session_id": "session-1775938024",
+      "user_input": "Python file with a code of generating all the sum and printing it of an array.",
+      "summary": "\u2705 Generated `python` code and saved to `sum_array.py`.\n\n```python\ndef array_sum(arr):\n    \"\"\"\n    Calculate the sum of all elements in an array.\n\n    ",
+      "timestamp": "2026-04-12T01:41:59.544946"
+    }
+  ],
+  "files": [
+    {
+      "filename": "cricket_poem.txt",
+      "summary": "create \u2192 cricket_poem.txt.",
+      "type": "code",
+      "created_at": "2026-04-11T22:48:03.865375"
+    },
+    {
+      "filename": "palindrome.py",
+      "summary": "Generated python code \u2192 saved palindrome.py",
+      "type": "code",
+      "created_at": "2026-04-11T22:59:08.050475"
+    },
+    {
+      "filename": "check_element.cpp",
+      "summary": "Generated cpp code \u2192 saved check_element.cpp",
+      "type": "code",
+      "created_at": "2026-04-11T23:15:39.534234"
+    },
+    {
+      "filename": "hello_world.py",
+      "summary": "Generated python code \u2192 saved hello_world.py",
+      "type": "code",
+      "created_at": "2026-04-11T23:29:38.323931"
+    },
+    {
+      "filename": "hello.cpp",
+      "summary": "Generated cpp code \u2192 saved hello.cpp",
+      "type": "code",
+      "created_at": "2026-04-11T23:31:44.077312"
+    },
+    {
+      "filename": "hello.cpp",
+      "summary": "Generated cpp code \u2192 saved hello.cpp",
+      "type": "code",
+      "created_at": "2026-04-11T23:36:20.990331"
+    },
+    {
+      "filename": "main.cpp",
+      "summary": "Generated cpp code \u2192 saved main.cpp",
+      "type": "code",
+      "created_at": "2026-04-12T01:11:19.339820"
+    },
+    {
+      "filename": "square.py",
+      "summary": "Generated python code \u2192 saved square.py",
+      "type": "code",
+      "created_at": "2026-04-12T01:18:35.164632"
+    },
+    {
+      "filename": "cube.py",
+      "summary": "Generated python code \u2192 saved cube.py",
+      "type": "code",
+      "created_at": "2026-04-12T01:32:47.265595"
+    },
+    {
+      "filename": "root.py",
+      "summary": "Generated python code \u2192 saved root.py",
+      "type": "code",
+      "created_at": "2026-04-12T01:35:06.218730"
+    },
+    {
+      "filename": "check_number.py",
+      "summary": "Generated python code \u2192 saved check_number.py",
+      "type": "code",
+      "created_at": "2026-04-12T01:38:20.933525"
+    },
+    {
+      "filename": "machine_learning.txt",
+      "summary": "create \u2192 machine_learning.txt.",
+      "type": "code",
+      "created_at": "2026-04-12T01:40:45.564115"
+    },
+    {
+      "filename": "sum_array.py",
+      "summary": "Generated python code \u2192 saved sum_array.py",
+      "type": "code",
+      "created_at": "2026-04-12T01:41:59.496351"
+    }
+  ]
+}
